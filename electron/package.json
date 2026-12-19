@@ -1,7 +1,7 @@
 {
   "name": "ma-mevarchim",
   "productName": "מה מברכים",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "מה מברכים – איזו ברכה מברכים על אוכל ושתייה",
   "author": "ibfix",
   "main": "main.js",
@@ -16,13 +16,34 @@
   "build": {
     "appId": "com.ibfix.mamevarchim",
     "productName": "MaMevarchim",
-    "directories": { "output": "dist", "buildResources": "." },
-    "files": ["main.js", "preload.js", "package.json"],
-    "extraResources": [{ "from": "app", "to": "app" }],
+    "directories": {
+      "output": "dist",
+      "buildResources": "."
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "app",
+        "to": "app"
+      }
+    ],
     "icon": "icon.png",
-    "win": { "target": "portable", "artifactName": "ma-mevarchim.exe" },
-    "portable": { "artifactName": "ma-mevarchim.exe" },
-    "linux": { "target": "AppImage", "artifactName": "ma-mevarchim.AppImage", "category": "Education" },
+    "win": {
+      "target": "portable",
+      "artifactName": "ma-mevarchim.exe"
+    },
+    "portable": {
+      "artifactName": "ma-mevarchim.exe"
+    },
+    "linux": {
+      "target": "AppImage",
+      "artifactName": "ma-mevarchim.AppImage",
+      "category": "Education"
+    },
     "publish": null
   }
 }
