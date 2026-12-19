@@ -10,3 +10,11 @@ public/icons
 public/favicon.svg
 assets/*.png
 bundle.zip
+
+# Signing keys and secrets never go in the repo (CI reads them from GitHub Secrets)
+*.jks
+*.keystore
+*.p12
+*.lineage
+.env
+.env.*
